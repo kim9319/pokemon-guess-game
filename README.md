@@ -15,7 +15,7 @@ An interactive, retro-styled **"Who's That Pokémon?" browser trivia game** buil
 👉 **[Play the Game Live Here](#)** https://kim9319.github.io/pokemon-guess-game/
 **
 
-> 💡 **Tip:** Add a screenshot or GIF of your Pokédex interface right here to boost clicks and GitHub stars!
+
 
 ---
 
